@@ -15,11 +15,14 @@ Input and Circuit Declaration Name
 -Both input and circuit declarations names must be a capital letter from  A-Z.
 ## Input Declaration:
 -Input declaration follow the following scheme:
+
 InputName = Value
+
 ## Value:
 -A value can be either '1' or '0'
 ## Circuit Declaration:
 * Circuit Declarations follow the following scheme:
+
 CircuitName = ‘InputName or PreviousCircuitName’ ‘operation’  ‘InputName or PreviousCircuitName’
 * Note: Circuit Declarations can have multiple operations chained together and the use of parentheses is allowed for clearer reading of the code.
 ## Operations:
