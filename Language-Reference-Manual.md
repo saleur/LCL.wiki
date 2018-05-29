@@ -13,9 +13,11 @@ b) java -classpath runnable app.LCLApplication
 Code Rules: 
 Input and Circuit Declaration Name
 -Both input and circuit declarations names must be a capital letter from  A-Z.
-## Input Declaration Values:
+## Input Declaration:
 -Input declaration follow the following scheme:
-InputName = ‘1’ or ‘0’
+InputName = Value
+## Value:
+-A value can be either '1' or '0'
 ## Circuit Declaration:
 -Circuit Declarations follow the following scheme:
 CircuitName = ‘InputName or PreviousCircuitName’ ‘operation’  ‘InputName or PreviousCircuitName’
