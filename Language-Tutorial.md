@@ -17,7 +17,9 @@ In the case of assigning new variables in the GUI, you need to press the edit bu
 In order to declare a circuit in the simulation, the user must write the logical expression in the lclcode.txt file. Once open, the user can start declaring circuits following the LCL Syntaxis. An example circuit declaration would look like this:
 
 E=CorD
+
 M=DandNorG
+
 F=(AxorE)nor(BandC)
 
 -Note that variable names must be in uppercase letters and operations in lowercase, this will allow the LCL program to differentiate between variables and operations. 
