@@ -1,6 +1,6 @@
 # Language Reference Manual
 ## Applications Included:
-a)LCLApp.py - This translates the LCL code found in the ‘lclcode.txt’ file and creates the required Java files that need to be compiled and ran using the Java Compiler.
+a)[LCLAPP.py](https://github.com/saleur/LCL/blob/master/LCLAPP.py) - This translates the LCL code found in the ‘lclcode.txt’ file and creates the required Java files that need to be compiled and ran using the Java Compiler.
 ## Requirements:
 1. LCL Code in the lclcode.txt file.
 2. Latest Java JDK installed(Java 9 or higher).
