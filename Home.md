@@ -1,2 +1,1 @@
-# Introduction
-The Logical Circuits Language, or LCL for short, is a simple programming language that allows a user to simulate a logical circuit with a few lines of code which are parsed into a Java intermediate code. After the successful compilation and execution of LCL intermediate code the user will be presented with their circuit in a GUI that allows them to see the result of their circuit simulation as well as edit the current circuit in real time to simulate other logical circuits by following the LCL code syntax.
+* [Introduction](https://github.com/saleur/LCL/wiki/Introduction)
