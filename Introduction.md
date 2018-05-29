@@ -8,3 +8,16 @@ Sometimes you want to simulate a simple logical circuit and you don’t want to 
 * Translate LCL’s simple grammar into complex Java code that can be compiled and run.
 * Create a GUI that presents your logical circuits and simulates them and allows for  real-time editing of those circuits.
 
+## Aproach
+![](https://github.com/saleur/LCL/blob/master/Project%20Images/Language%20Architecture.jpg)
+### The LCL Architecture works as follows:
+1. First the user writes code in the lclcode.txt file following the LCL grammar.
+2. Then the user runs the LCL translator which reads the LCL code in the lclcode.txt file and is sent to the PLY Lexer 
+which tokenizes the code and which is later sent to the PLY Parser which parses it.
+3. When the PLY Parser finishes the Java Intermediate is created.
+4. The Java Intermediate Code creates the GUI and logical circuits.
+5. After the code is ready, the user can compile it using the Java Compiler.
+6. The LCL GUI Application can be executed to simulate the logical circuits.
+
+## Video Presentation
+[https://www.youtube.com/watch?v=668EVaHnnJc&feature=youtu.be](https://youtubevideourl)
