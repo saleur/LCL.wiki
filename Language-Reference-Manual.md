@@ -12,16 +12,16 @@ a) javac -d runnable -sourcepath LCLCompilable LCLCompilable/app/LCLApplication.
 b) java -classpath runnable app.LCLApplication
 Code Rules: 
 Input and Circuit Declaration Name
-	-Both input and circuit declarations names must be a capital letter from  A-Z.
+-Both input and circuit declarations names must be a capital letter from  A-Z.
 ## Input Declaration Values:
-	-Input declaration follow the following scheme:
-	 InputName = ‘1’ or ‘0’
+-Input declaration follow the following scheme:
+InputName = ‘1’ or ‘0’
 ## Circuit Declaration:
-	-Circuit Declarations follow the following scheme:
-	 CircuitName = ‘InputName or PreviousCircuitName’ ‘operation’  ‘InputName or PreviousCircuitName’
-         -Note: Circuit Declarations can have multiple operations chained together and the use of parentheses is allowed for clearer reading of the code.
+-Circuit Declarations follow the following scheme:
+CircuitName = ‘InputName or PreviousCircuitName’ ‘operation’  ‘InputName or PreviousCircuitName’
+-Note: Circuit Declarations can have multiple operations chained together and the use of parentheses is allowed for clearer reading of the code.
 ## Operations:
-	-These are the valid operations which must be written in lowercase:
+-These are the valid operations which must be written in lowercase:
 1. and - for AND operation
 2. or - for OR operation
 3. xor - for XOR operation
