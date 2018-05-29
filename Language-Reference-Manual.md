@@ -8,8 +8,8 @@ a)[LCLAPP.py](https://github.com/saleur/LCL/blob/master/LCLAPP.py) - This transl
 4. Files found in LCL repository.
 ## Application Execution:
 When the above requirements are met run LCLApp.py and then run the following Java terminal commands from within the LCL directory:
-a) javac -d runnable -sourcepath LCLCompilable LCLCompilable/app/LCLApplication.java
-b) java -classpath runnable app.LCLApplication
+1. javac -d runnable -sourcepath LCLCompilable LCLCompilable/app/LCLApplication.java
+2. java -classpath runnable app.LCLApplication
 Code Rules: 
 Input and Circuit Declaration Name
 -Both input and circuit declarations names must be a capital letter from  A-Z.
